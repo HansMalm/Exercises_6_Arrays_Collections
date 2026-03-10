@@ -15,5 +15,21 @@ public class Main {
 
         }
          */
+        int[] indexOfArray = new int[] {2,3,5,6,7};
+        System.out.println(indexOf(indexOfArray, 5));
+    }
+
+    //Exercise 2: indexOf Method.
+    public static int indexOf(int[] arrayOf, int index) {
+        int returnValue = 0;
+        for (int number : arrayOf){
+            if (number == index) {
+                returnValue = arrayOf[number];
+            }
+            else {
+                returnValue = -1;
+            }
+        }
+        return returnValue;
     }
 }
